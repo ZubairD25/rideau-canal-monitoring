@@ -1,30 +1,15 @@
 # rideau-canal-monitoring
-Real-time IoT monitoring system for the Rideau Canal using Azure cloud services
+Real time IoT monitoring system for the Rideau Canal using Azure cloud services
 
 
-# Project Repository Links
+## System Architecture
 
-## Student Information
+The system simulates IoT sensors at three locations along
+the Rideau Canal. Sensor readings are transmitted
+every 10 seconds to Azure IoT Hub.
 
-- **Name:** Your Full Name
-- **Student ID:** Your Student ID
-- **Course:** CST8916 - Fall 2026
 
-## Repository Links
+![Rideau Canal Monitoring Architecture](architecture/architecture.png)
 
-### 1. Main Documentation Repository
-- **URL:** https://github.com/ZubairD25/rideau-canal-monitoring
-- **Description:** Project documentation, architecture,
-  screenshots and implementation guides.
 
-### 2. Sensor Simulation Repository
-- **URL:** https://github.com/ZubairD25/rideau-canal-sensor-simulation
-- **Description:** IoT sensor simulation code.
 
-### 3. Web Dashboard Repository
-- **URL:** https://github.com/ZubairD25/rideau-canal-dashboard
-- **Description:** Real time monitoring dashboard.
-
-## Demo
-
-- **Video Demo:** To be added.
