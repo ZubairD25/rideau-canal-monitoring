@@ -21,6 +21,6 @@
 - **URL:** https://github.com/ZubairD25/rideau-canal-dashboard
 - **Description:** Real time monitoring dashboard.
 
-## Demo
+## Video Demonstration
 
-- **Video Demo:** To be added.
+- [Watch the project demonstration on YouTube](https://youtu.be/6EPyw_dNST4)
